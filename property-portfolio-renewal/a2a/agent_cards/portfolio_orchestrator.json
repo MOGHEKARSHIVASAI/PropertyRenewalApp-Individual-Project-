@@ -1,0 +1,25 @@
+{
+  "name": "portfolio_orchestrator",
+  "description": "Property portfolio renewal orchestrator for mid-market commercial insurance. Accepts portfolio JSON, fans out N parallel property pipelines (change detection → risk re-evaluation → renewal recommendation), aggregates results into portfolio summary, and provides conversational review interface adapted to underwriter experience level (junior vs senior).",
+  "url": "http://localhost:8001",
+  "version": "1.0.0",
+  "capabilities": { "streaming": true, "pushNotifications": false },
+  "skills": [
+    {
+      "id": "portfolio-batch-review",
+      "name": "Portfolio Batch Renewal Review",
+      "description": "Processes 10-50 commercial properties in parallel: field-level change detection, 4-category risk re-evaluation with CoT delta scoring, and few-shot renewal recommendation classification. Returns portfolio summary with decision mix, risk trend, flagged properties, and premium impact estimate.",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": ["Process the Midwest Office Portfolio for renewal", "Run batch review on data/portfolios/southeast_retail.json"]
+    },
+    {
+      "id": "portfolio-conversational-review",
+      "name": "Portfolio Conversational Review",
+      "description": "Interactive post-batch review. Adapts to underwriter experience level. Junior analysts get full property walkthroughs with term explanations. Senior managers get exceptions-only summaries with drill-down on demand.",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": ["Tell me about the flood zone change on property 3", "Show me only flagged properties", "What does FEMA Zone AE mean?"]
+    }
+  ]
+}

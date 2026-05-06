@@ -1,0 +1,17 @@
+{
+  "name": "change_detection_agent",
+  "description": "Compares current-year vs prior-year commercial property data to detect and classify all changes for insurance renewal underwriting.",
+  "url": "http://localhost:8002",
+  "version": "1.0.0",
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "skills": [
+    {
+      "id": "property-change-detection",
+      "name": "Property Change Detection",
+      "description": "Field-by-field comparison of current-year vs prior-year property data. Classifies every detected change as MATERIAL (risk-affecting), NOTABLE (review-worthy), or COSMETIC (no risk impact). Returns structured change report with counts and detailed change list.",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": ["Detect changes for PROP-SE-003 between 2024 and 2025 renewal year data"]
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "portfolio_id": "PF-MIDWEST-001",
+  "portfolio_name": "Midwest Office Portfolio",
+  "account_name": "Heartland Commercial Properties LLC",
+  "renewal_date": "2026-07-01",
+  "broker": "Marsh McLennan — Chicago",
+  "current_premium": 485000,
+  "properties": [
+    {
+      "property_id": "PROP-MW-001",
+      "property_name": "200 Lakeview Office Park",
+      "address": "200 N Lakeview Ave, Chicago, IL 60601",
+      "property_type": "office",
+      "total_insured_value": 12500000,
+      "current_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 6,
+          "year_built": 1998,
+          "stories": 12,
+          "total_sqft": 185000,
+          "roof_type": "built_up",
+          "roof_age_years": 8,
+          "last_renovation_year": 2023,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Midwest Financial Group",
+          "vacancy_rate_pct": 5,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1200
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.2
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 6,
+          "year_built": 1998,
+          "stories": 12,
+          "total_sqft": 185000,
+          "roof_type": "built_up",
+          "roof_age_years": 7,
+          "last_renovation_year": 2023,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Midwest Financial Group",
+          "vacancy_rate_pct": 5,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1200
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.2
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    },
+    {
+      "property_id": "PROP-MW-002",
+      "property_name": "550 Wacker Drive Tower",
+      "address": "550 W Wacker Dr, Chicago, IL 60606",
+      "property_type": "office",
+      "total_insured_value": 34800000,
+      "current_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 7,
+          "year_built": 2007,
+          "stories": 31,
+          "total_sqft": 540000,
+          "roof_type": "single_ply",
+          "roof_age_years": 10,
+          "last_renovation_year": 2020,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Great Lakes Consulting",
+          "vacancy_rate_pct": 4,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 2800
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 2,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.6
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 7,
+          "year_built": 2007,
+          "stories": 31,
+          "total_sqft": 540000,
+          "roof_type": "single_ply",
+          "roof_age_years": 10,
+          "last_renovation_year": 2020,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Great Lakes Consulting",
+          "vacancy_rate_pct": 4,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 2800
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 2,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.6
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    },
+    {
+      "property_id": "PROP-MW-003",
+      "property_name": "77 West Monroe",
+      "address": "77 W Monroe St, Chicago, IL 60603",
+      "property_type": "office",
+      "total_insured_value": 21400000,
+      "current_year": {
+        "construction": {
+          "construction_type": "joisted_masonry",
+          "construction_class": 4,
+          "year_built": 1989,
+          "stories": 18,
+          "total_sqft": 302000,
+          "roof_type": "modified_bitumen",
+          "roof_age_years": 11,
+          "last_renovation_year": 2019,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Monroe Legal Partners",
+          "vacancy_rate_pct": 8,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1650
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.9
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 18000,
+          "largest_single_loss": 18000,
+          "loss_ratio_3yr": 0.05
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "joisted_masonry",
+          "construction_class": 4,
+          "year_built": 1989,
+          "stories": 18,
+          "total_sqft": 302000,
+          "roof_type": "modified_bitumen",
+          "roof_age_years": 10,
+          "last_renovation_year": 2019,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Monroe Legal Partners",
+          "vacancy_rate_pct": 15,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1650
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.9
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 18000,
+          "largest_single_loss": 18000,
+          "loss_ratio_3yr": 0.05
+        }
+      }
+    },
+    {
+      "property_id": "PROP-MW-004",
+      "property_name": "180 N Michigan Ave",
+      "address": "180 N Michigan Ave, Chicago, IL 60601",
+      "property_type": "office",
+      "total_insured_value": 17850000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 1995,
+          "stories": 16,
+          "total_sqft": 248000,
+          "roof_type": "single_ply",
+          "roof_age_years": 9,
+          "last_renovation_year": 2022,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Michigan Avenue Insurance Services",
+          "vacancy_rate_pct": 7,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1500
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.0
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 1995,
+          "stories": 16,
+          "total_sqft": 248000,
+          "roof_type": "single_ply",
+          "roof_age_years": 8,
+          "last_renovation_year": 2022,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Michigan Avenue Insurance Services",
+          "vacancy_rate_pct": 7,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1500
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.0
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    },
+    {
+      "property_id": "PROP-MW-005",
+      "property_name": "320 S Canal Street",
+      "address": "320 S Canal St, Chicago, IL 60606",
+      "property_type": "office",
+      "total_insured_value": 28000000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 2002,
+          "stories": 24,
+          "total_sqft": 415000,
+          "roof_type": "single_ply",
+          "roof_age_years": 9,
+          "last_renovation_year": 2025,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Canal Street Technology Hub",
+          "vacancy_rate_pct": 6,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 2300
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 2,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.8
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 42000,
+          "largest_single_loss": 42000,
+          "loss_ratio_3yr": 0.08
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 2002,
+          "stories": 24,
+          "total_sqft": 415000,
+          "roof_type": "single_ply",
+          "roof_age_years": 8,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Canal Street Technology Hub",
+          "vacancy_rate_pct": 6,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 2300
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 2,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.8
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 42000,
+          "largest_single_loss": 42000,
+          "loss_ratio_3yr": 0.08
+        }
+      }
+    },
+    {
+      "property_id": "PROP-MW-006",
+      "property_name": "450 E Ohio Street",
+      "address": "450 E Ohio St, Chicago, IL 60611",
+      "property_type": "office",
+      "total_insured_value": 16200000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 2001,
+          "stories": 14,
+          "total_sqft": 210000,
+          "roof_type": "single_ply",
+          "roof_age_years": 10,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Ohio Street Asset Management",
+          "vacancy_rate_pct": 9,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1350
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.3
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 2001,
+          "stories": 14,
+          "total_sqft": 210000,
+          "roof_type": "single_ply",
+          "roof_age_years": 9,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Ohio Street Asset Management",
+          "vacancy_rate_pct": 9,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1350
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.3
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    }
+  ]
+}

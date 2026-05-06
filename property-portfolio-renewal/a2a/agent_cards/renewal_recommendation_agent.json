@@ -1,0 +1,16 @@
+{
+  "name": "renewal_recommendation_agent",
+  "description": "Generates property renewal decisions for mid-market commercial insurance based on change detection and risk re-evaluation results.",
+  "url": "http://localhost:8004",
+  "version": "1.0.0",
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "skills": [
+    {
+      "id": "renewal-recommendation",
+      "name": "Property Renewal Recommendation",
+      "description": "Classifies renewal decision into 4 categories: RENEW_AS_IS, RENEW_WITH_ADJUSTMENTS, REFER_TO_SENIOR, or NON_RENEW. Uses few-shot classification with 4 examples. Returns decision, confidence (HIGH/MEDIUM/LOW), evidence, rationale, and adjustment recommendations.",
+      "inputModes": ["text"],
+      "outputModes": ["text"]
+    }
+  ]
+}

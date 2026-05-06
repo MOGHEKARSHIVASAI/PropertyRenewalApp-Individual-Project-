@@ -1,0 +1,478 @@
+{
+  "portfolio_id": "PF-SOUTHEAST-001",
+  "portfolio_name": "Southeast Retail Portfolio",
+  "account_name": "Sunbelt Retail Holdings Inc",
+  "renewal_date": "2026-08-15",
+  "broker": "Marsh McLennan - Florida Gulf",
+  "current_premium": 392000,
+  "properties": [
+    {
+      "property_id": "PROP-SE-001",
+      "property_name": "100 Bayshore Strip Mall",
+      "address": "100 Bayshore Blvd, Tampa, FL 33606",
+      "property_type": "retail",
+      "total_insured_value": 9800000,
+      "current_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 5,
+          "year_built": 1999,
+          "stories": 2,
+          "total_sqft": 89000,
+          "roof_type": "single_ply",
+          "roof_age_years": 11,
+          "last_renovation_year": 2022,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Bayshore Pharmacy",
+          "vacancy_rate_pct": 6,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 520
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.6
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 12000,
+          "largest_single_loss": 12000,
+          "loss_ratio_3yr": 0.04
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 5,
+          "year_built": 1999,
+          "stories": 2,
+          "total_sqft": 89000,
+          "roof_type": "single_ply",
+          "roof_age_years": 10,
+          "last_renovation_year": 2022,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Bayshore Pharmacy",
+          "vacancy_rate_pct": 6,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 520
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.6
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 12000,
+          "largest_single_loss": 12000,
+          "loss_ratio_3yr": 0.04
+        }
+      }
+    },
+    {
+      "property_id": "PROP-SE-002",
+      "property_name": "225 Palm Avenue Retail Center",
+      "address": "225 Palm Ave N, St Petersburg, FL 33701",
+      "property_type": "retail",
+      "total_insured_value": 11400000,
+      "current_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 4,
+          "year_built": 2004,
+          "stories": 2,
+          "total_sqft": 102000,
+          "roof_type": "single_ply",
+          "roof_age_years": 9,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Palm Avenue Home Goods",
+          "vacancy_rate_pct": 5,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 640
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.1
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 4,
+          "year_built": 2004,
+          "stories": 2,
+          "total_sqft": 102000,
+          "roof_type": "single_ply",
+          "roof_age_years": 8,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Palm Avenue Home Goods LLC",
+          "vacancy_rate_pct": 5,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 640
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.1
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    },
+    {
+      "property_id": "PROP-SE-003",
+      "property_name": "450 Gulf Coast Retail Plaza",
+      "address": "450 Gulf to Bay Blvd, Tampa, FL 33609",
+      "property_type": "retail",
+      "total_insured_value": 15600000,
+      "current_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 4,
+          "year_built": 2006,
+          "stories": 2,
+          "total_sqft": 131000,
+          "roof_type": "single_ply",
+          "roof_age_years": 12,
+          "last_renovation_year": 2020,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "VE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "restaurant",
+          "primary_tenant": "Harbor Grill Collective",
+          "vacancy_rate_pct": 4,
+          "cooking_operations": true,
+          "public_assembly": true,
+          "max_occupant_load": 760
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.4
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 45000,
+          "largest_single_loss": 45000,
+          "loss_ratio_3yr": 0.12
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 4,
+          "year_built": 2006,
+          "stories": 2,
+          "total_sqft": 131000,
+          "roof_type": "single_ply",
+          "roof_age_years": 11,
+          "last_renovation_year": 2020,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Harbor Retail Partners",
+          "vacancy_rate_pct": 4,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 760
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.4
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 45000,
+          "largest_single_loss": 45000,
+          "loss_ratio_3yr": 0.12
+        }
+      }
+    },
+    {
+      "property_id": "PROP-SE-004",
+      "property_name": "610 Suncoast Shopping Village",
+      "address": "610 Gulf to Bay Blvd, Clearwater, FL 33755",
+      "property_type": "retail",
+      "total_insured_value": 12800000,
+      "current_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 4,
+          "year_built": 1993,
+          "stories": 2,
+          "total_sqft": 116000,
+          "roof_type": "built_up",
+          "roof_age_years": 16,
+          "last_renovation_year": 2018,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "severe",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Suncoast Department Stores",
+          "vacancy_rate_pct": 9,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 700
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 4,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 2.2
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 28000,
+          "largest_single_loss": 28000,
+          "loss_ratio_3yr": 0.09
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "masonry_non_combustible",
+          "construction_class": 4,
+          "year_built": 1993,
+          "stories": 2,
+          "total_sqft": 116000,
+          "roof_type": "built_up",
+          "roof_age_years": 15,
+          "last_renovation_year": 2018,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Suncoast Department Stores",
+          "vacancy_rate_pct": 9,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 700
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 4,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 2.2
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 28000,
+          "largest_single_loss": 28000,
+          "loss_ratio_3yr": 0.09
+        }
+      }
+    },
+    {
+      "property_id": "PROP-SE-005",
+      "property_name": "800 Coastal Industrial Ave",
+      "address": "800 Coastal Ave, Sarasota, FL 34236",
+      "property_type": "retail",
+      "total_insured_value": 19100000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 4,
+          "year_built": 1990,
+          "stories": 2,
+          "total_sqft": 142000,
+          "roof_type": "built_up",
+          "roof_age_years": 13,
+          "last_renovation_year": 2017,
+          "code_violations": [
+            "electrical_panel_non_compliant",
+            "fire_escape_inadequate"
+          ]
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": true,
+          "hazmat_details": "Solvent-based coating chemicals stored for light fabrication tenant operations."
+        },
+        "occupancy": {
+          "occupancy_type": "light_manufacturing",
+          "primary_tenant": "Coastal Components Fabrication",
+          "vacancy_rate_pct": 11,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 430
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "local",
+          "fire_protection_class": 5,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 3.1
+        },
+        "loss": {
+          "claims_last_3yr": 2,
+          "total_incurred_last_3yr": 95000,
+          "largest_single_loss": 63000,
+          "loss_ratio_3yr": 0.21
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 4,
+          "year_built": 1990,
+          "stories": 2,
+          "total_sqft": 142000,
+          "roof_type": "built_up",
+          "roof_age_years": 12,
+          "last_renovation_year": 2017,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "high",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "general_retail",
+          "primary_tenant": "Coastal Trade Outlets",
+          "vacancy_rate_pct": 11,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 430
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "local",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 3.1
+        },
+        "loss": {
+          "claims_last_3yr": 2,
+          "total_incurred_last_3yr": 95000,
+          "largest_single_loss": 63000,
+          "loss_ratio_3yr": 0.21
+        }
+      }
+    }
+  ]
+}

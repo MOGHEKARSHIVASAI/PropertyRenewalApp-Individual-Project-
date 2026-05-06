@@ -1,0 +1,673 @@
+{
+  "portfolio_id": "PF-NORTHEAST-001",
+  "portfolio_name": "Northeast Mixed Portfolio",
+  "account_name": "Atlantic Urban Asset Group",
+  "renewal_date": "2026-09-01",
+  "broker": "Marsh McLennan - Northeast Metro",
+  "current_premium": 621000,
+  "properties": [
+    {
+      "property_id": "PROP-NE-001",
+      "property_name": "88 Broadway Office",
+      "address": "88 Broadway, New York, NY 10004",
+      "property_type": "office",
+      "total_insured_value": 32500000,
+      "current_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 7,
+          "year_built": 2001,
+          "stories": 28,
+          "total_sqft": 470000,
+          "roof_type": "single_ply",
+          "roof_age_years": 9,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Broadway Capital Advisors",
+          "vacancy_rate_pct": 4,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 2500
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 2,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.5
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 7,
+          "year_built": 2001,
+          "stories": 28,
+          "total_sqft": 470000,
+          "roof_type": "single_ply",
+          "roof_age_years": 8,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Broadway Capital Advisors",
+          "vacancy_rate_pct": 4,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 2500
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 2,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.5
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    },
+    {
+      "property_id": "PROP-NE-002",
+      "property_name": "210 Jersey Ave",
+      "address": "210 Jersey Ave, Jersey City, NJ 07302",
+      "property_type": "mixed_use",
+      "total_insured_value": 18700000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 1997,
+          "stories": 11,
+          "total_sqft": 210000,
+          "roof_type": "modified_bitumen",
+          "roof_age_years": 10,
+          "last_renovation_year": 2020,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "mixed_use",
+          "primary_tenant": "Hudson Square Properties",
+          "vacancy_rate_pct": 7,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 980
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.8
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 22000,
+          "largest_single_loss": 22000,
+          "loss_ratio_3yr": 0.06
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 1997,
+          "stories": 11,
+          "total_sqft": 210000,
+          "roof_type": "modified_bitumen",
+          "roof_age_years": 9,
+          "last_renovation_year": 2020,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "mixed_use",
+          "primary_tenant": "Hudson Square Properties",
+          "vacancy_rate_pct": 10,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 980
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.8
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 22000,
+          "largest_single_loss": 22000,
+          "loss_ratio_3yr": 0.06
+        }
+      }
+    },
+    {
+      "property_id": "PROP-NE-003",
+      "property_name": "55 Congress St",
+      "address": "55 Congress St, Boston, MA 02109",
+      "property_type": "office",
+      "total_insured_value": 26600000,
+      "current_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 6,
+          "year_built": 1994,
+          "stories": 20,
+          "total_sqft": 355000,
+          "roof_type": "single_ply",
+          "roof_age_years": 12,
+          "last_renovation_year": 2019,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Congress Street Analytics",
+          "vacancy_rate_pct": 6,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1900
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.7
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "fire_resistive",
+          "construction_class": 6,
+          "year_built": 1994,
+          "stories": 20,
+          "total_sqft": 355000,
+          "roof_type": "single_ply",
+          "roof_age_years": 11,
+          "last_renovation_year": 2019,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Congress Street Analytics",
+          "vacancy_rate_pct": 6,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 1900
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 4,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.7
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    },
+    {
+      "property_id": "PROP-NE-004",
+      "property_name": "44 Elm Street Office",
+      "address": "44 Elm St, Newark, NJ 07102",
+      "property_type": "office",
+      "total_insured_value": 12100000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 4,
+          "year_built": 1988,
+          "stories": 9,
+          "total_sqft": 146000,
+          "roof_type": "modified_bitumen",
+          "roof_age_years": 13,
+          "last_renovation_year": 2026,
+          "code_violations": [
+            "electrical_panel_non_compliant"
+          ]
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Elm Street Administrative Services",
+          "vacancy_rate_pct": 12,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 890
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 4,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.5
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 26000,
+          "largest_single_loss": 26000,
+          "loss_ratio_3yr": 0.11
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 4,
+          "year_built": 1988,
+          "stories": 9,
+          "total_sqft": 146000,
+          "roof_type": "modified_bitumen",
+          "roof_age_years": 12,
+          "last_renovation_year": 2016,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "X",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "professional_office",
+          "primary_tenant": "Elm Street Administrative Services",
+          "vacancy_rate_pct": 12,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 890
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 4,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 1.5
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 26000,
+          "largest_single_loss": 26000,
+          "loss_ratio_3yr": 0.11
+        }
+      }
+    },
+    {
+      "property_id": "PROP-NE-005",
+      "property_name": "150 Harbor View Mixed Use",
+      "address": "150 Harbor Blvd, Hoboken, NJ 07030",
+      "property_type": "mixed_use",
+      "total_insured_value": 23100000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 2005,
+          "stories": 13,
+          "total_sqft": 286000,
+          "roof_type": "single_ply",
+          "roof_age_years": 8,
+          "last_renovation_year": 2024,
+          "code_violations": [
+            "fire_escape_non_compliant"
+          ]
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "mixed_use",
+          "primary_tenant": "Harbor View Living and Dining",
+          "vacancy_rate_pct": 5,
+          "cooking_operations": true,
+          "public_assembly": true,
+          "max_occupant_load": 1400,
+          "ground_floor_use": "restaurant"
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.9
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 34000,
+          "largest_single_loss": 34000,
+          "loss_ratio_3yr": 0.09
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 5,
+          "year_built": 2005,
+          "stories": 13,
+          "total_sqft": 286000,
+          "roof_type": "single_ply",
+          "roof_age_years": 7,
+          "last_renovation_year": 2021,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "mixed_use",
+          "primary_tenant": "Harbor View Living and Dining",
+          "vacancy_rate_pct": 5,
+          "cooking_operations": false,
+          "public_assembly": true,
+          "max_occupant_load": 1400,
+          "ground_floor_use": "office"
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 3,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 0.9
+        },
+        "loss": {
+          "claims_last_3yr": 1,
+          "total_incurred_last_3yr": 34000,
+          "largest_single_loss": 34000,
+          "loss_ratio_3yr": 0.09
+        }
+      }
+    },
+    {
+      "property_id": "PROP-NE-006",
+      "property_name": "320 Granite Industrial Park",
+      "address": "320 Granite Ave, Newark, NJ 07105",
+      "property_type": "industrial",
+      "total_insured_value": 36400000,
+      "current_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 3,
+          "year_built": 1978,
+          "stories": 4,
+          "total_sqft": 510000,
+          "roof_type": "built_up",
+          "roof_age_years": 18,
+          "last_renovation_year": 2009,
+          "code_violations": [
+            "structural_crack_foundation"
+          ]
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": true,
+          "hazmat_details": "On-site storage of industrial solvents and corrosive cleaning compounds for light chemical blending."
+        },
+        "occupancy": {
+          "occupancy_type": "light_manufacturing_chemical",
+          "primary_tenant": "Granite Process Materials",
+          "vacancy_rate_pct": 3,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 620
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "local",
+          "fire_protection_class": 5,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 2.9
+        },
+        "loss": {
+          "claims_last_3yr": 2,
+          "total_incurred_last_3yr": 148000,
+          "largest_single_loss": 98000,
+          "loss_ratio_3yr": 0.24
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "non_combustible",
+          "construction_class": 3,
+          "year_built": 1978,
+          "stories": 4,
+          "total_sqft": 510000,
+          "roof_type": "built_up",
+          "roof_age_years": 17,
+          "last_renovation_year": 2009,
+          "code_violations": []
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "warehouse",
+          "primary_tenant": "Granite Logistics Storage",
+          "vacancy_rate_pct": 3,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 620
+        },
+        "protection": {
+          "sprinkler_status": "partial_wet",
+          "alarm_status": "local",
+          "fire_protection_class": 5,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 2.9
+        },
+        "loss": {
+          "claims_last_3yr": 2,
+          "total_incurred_last_3yr": 148000,
+          "largest_single_loss": 98000,
+          "loss_ratio_3yr": 0.24
+        }
+      }
+    },
+    {
+      "property_id": "PROP-NE-007",
+      "property_name": "125 Riverside Warehouse",
+      "address": "125 Riverside Dr, Bayonne, NJ 07002",
+      "property_type": "industrial",
+      "total_insured_value": 14600000,
+      "current_year": {
+        "construction": {
+          "construction_type": "joisted_masonry",
+          "construction_class": 3,
+          "year_built": 1972,
+          "stories": 3,
+          "total_sqft": 195000,
+          "roof_type": "built_up",
+          "roof_age_years": 22,
+          "last_renovation_year": 2004,
+          "code_violations": [
+            "building_condemned_order"
+          ],
+          "condemned": true
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "warehouse",
+          "primary_tenant": "Vacant",
+          "vacancy_rate_pct": 100,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 0
+        },
+        "protection": {
+          "sprinkler_status": "decommissioned",
+          "alarm_status": "none",
+          "fire_protection_class": 6,
+          "security_system": false,
+          "fire_extinguishers": false,
+          "distance_to_fire_station_miles": 3.8
+        },
+        "loss": {
+          "claims_last_3yr": 3,
+          "total_incurred_last_3yr": 185000,
+          "largest_single_loss": 92000,
+          "loss_ratio_3yr": 0.46
+        }
+      },
+      "prior_year": {
+        "construction": {
+          "construction_type": "joisted_masonry",
+          "construction_class": 3,
+          "year_built": 1972,
+          "stories": 3,
+          "total_sqft": 195000,
+          "roof_type": "built_up",
+          "roof_age_years": 21,
+          "last_renovation_year": 2004,
+          "code_violations": [],
+          "condemned": false
+        },
+        "hazards": {
+          "flood_zone": "AE",
+          "earthquake_zone": "low",
+          "windstorm_zone": "moderate",
+          "brush_fire_exposure": false,
+          "hazardous_materials": false,
+          "hazmat_details": null
+        },
+        "occupancy": {
+          "occupancy_type": "warehouse",
+          "primary_tenant": "Riverside Bulk Storage",
+          "vacancy_rate_pct": 0,
+          "cooking_operations": false,
+          "public_assembly": false,
+          "max_occupant_load": 170
+        },
+        "protection": {
+          "sprinkler_status": "full_wet",
+          "alarm_status": "central_station",
+          "fire_protection_class": 4,
+          "security_system": true,
+          "fire_extinguishers": true,
+          "distance_to_fire_station_miles": 3.8
+        },
+        "loss": {
+          "claims_last_3yr": 0,
+          "total_incurred_last_3yr": 0,
+          "largest_single_loss": 0,
+          "loss_ratio_3yr": 0.0
+        }
+      }
+    }
+  ]
+}

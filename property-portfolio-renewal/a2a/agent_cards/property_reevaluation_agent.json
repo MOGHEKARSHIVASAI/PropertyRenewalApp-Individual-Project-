@@ -1,0 +1,16 @@
+{
+  "name": "property_reevaluation_agent",
+  "description": "Re-evaluates risk delta for a single commercial property across fire, NatCat, occupancy, and building condition categories using Chain-of-Thought reasoning.",
+  "url": "http://localhost:8003",
+  "version": "1.0.0",
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "skills": [
+    {
+      "id": "property-risk-reevaluation",
+      "name": "Property Risk Re-evaluation",
+      "description": "Compares current-year vs prior-year property data across 4 risk categories (fire, NatCat, occupancy, building). All 4 assessed in parallel. Returns per-category delta scores (1-10 scale, prior and current) and overall risk trend using Chain-of-Thought reasoning.",
+      "inputModes": ["text"],
+      "outputModes": ["text"]
+    }
+  ]
+}
